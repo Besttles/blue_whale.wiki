@@ -6,3 +6,8 @@
 ##    @PropertySource("classpath:stuff.properties")
 ##    @ConfigurationProperties(prefix="com.stuff")
 ## 可以用`@Autowired`来进行取用
+
+## 参数间的互相引用
+`com.didispace.blog.name=程序猿DD
+com.didispace.blog.title=Spring Boot教程
+com.didispace.blog.desc=${com.didispace.blog.name}正在努力写《${com.didispace.blog.title}》`
